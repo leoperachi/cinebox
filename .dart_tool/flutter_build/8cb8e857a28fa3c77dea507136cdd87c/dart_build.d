@@ -1,0 +1,1 @@
+ /Users/leoperachi/Documents/Projetos/flutter-experience/cinebox_login_teste_app-main/projeto/cinebox/.dart_tool/flutter_build/8cb8e857a28fa3c77dea507136cdd87c/dart_build_result.json: 
